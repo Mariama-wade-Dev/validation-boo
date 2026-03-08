@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SB UI Kit Pro - Reproduction</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">SB UI Kit Pro</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link mx-2" href="#">Home</a></li>
+                
+                <li class="nav-item dropdown dropdown-mega">
+                    <a class="nav-link dropdown-toggle mx-2" href="#" data-bs-toggle="dropdown">Landings</a>
+                    <div class="dropdown-menu mega-menu shadow-lg border-0 p-0">
+                        <div class="row g-0">
+                            <div class="col-lg-5 bg-primary p-5 text-white d-none d-lg-block">
+                                <p class="mb-4 mt-5">Multipurpose landing pages for a variety of projects.</p>
+                                <a href="#" class="btn btn-light rounded-pill px-4 py-2 fw-bold text-primary">VIEW ALL</a>
+                            </div>
+                            <div class="col-lg-7 p-4">
+                                <div class="row">
+                                    <div class="col-6">
+                                        <h6 class="dropdown-header text-primary fw-bold">APPLICATIONS</h6>
+                                        <a class="dropdown-item" href="#">Mobile App</a>
+                                        <a class="dropdown-item" href="#">Desktop App</a>
+                                        <h6 class="dropdown-header text-primary fw-bold mt-3">BUSINESS</h6>
+                                        <a class="dropdown-item" href="#">Multipurpose</a>
+                                        <a class="dropdown-item" href="#">Agency</a>
+                                    </div>
+                                    <div class="col-6">
+                                        <h6 class="dropdown-header text-primary fw-bold">PERSONAL</h6>
+                                        <a class="dropdown-item" href="#">Resume</a>
+                                        <a class="dropdown-item" href="#">Portfolio</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle mx-2" href="#" id="navbarPages" role="button" data-bs-toggle="dropdown">
+        Pages
+    </a>
+    <div class="dropdown-menu dropdown-menu-end shadow border-0 p-3" style="min-width: 250px; border-radius: 0.75rem;">
+        <a class="dropdown-item d-flex align-items-center py-2" href="#">
+            <div class="icon-stack bg-primary-soft text-primary me-3"><i class="fas fa-layers"></i></div>
+            Basic Page
+        </a>
+        <a class="dropdown-item d-flex align-items-center py-2" href="#">
+            <div class="icon-stack bg-success-soft text-success me-3"><i class="fas fa-users"></i></div>
+            About Page
+        </a>
+    </div>
+</li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle mx-2" href="#" data-bs-toggle="dropdown">Documentation</a>
+                    <div class="dropdown-menu dropdown-menu-end shadow-lg border-0 p-3" style="min-width: 300px;">
+                        <a class="dropdown-item d-flex align-items-center p-3" href="#">
+                            <div class="icon-stack bg-primary-soft text-primary me-3"><i class="fas fa-book"></i></div>
+                            <div>
+                                <div class="fw-bold">Documentation</div>
+                                <div class="small text-muted">Usage instructions and reference</div>
+                            </div>
+                        </a>
+                        <a class="dropdown-item d-flex align-items-center p-3" href="#">
+                            <div class="icon-stack bg-blue-soft text-blue me-3"><i class="fas fa-code"></i></div>
+                            <div>
+                                <div class="fw-bold">Changelog</div>
+                                <div class="small text-muted">Updates and changes</div>
+                            </div>
+                        </a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <header class="hero-section text-white d-flex align-items-center">
+        <div class="container z-index-1">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Build your next project faster with SB UI Kit Pro</h1>
+                    <p class="lead mb-5 opacity-75">Welcome to SB UI Kit Pro, a toolkit for building beautiful web interfaces, created by the development team at Start Bootstrap.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="btn btn-teal btn-lg rounded-pill px-4">View Demos</a>
+                        <a href="#" class="btn btn-link text-white text-decoration-none">Documentation →</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/drawkit/color/drawkit-content-man-color.svg" alt="Hero" class="img-fluid hero-img">
+                </div>
+            </div>
+        </div>
+        <div class="shape-divider">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M600,112.77C268.63,112.77,0,65.52,0,7.23V120H1200V7.23C1200,65.52,931.37,112.77,600,112.77Z" fill="#ffffff"></path></svg>
+        </div>
+    </header>
+
+    <section class="py-5 bg-white">
+        <div class="container py-5 text-center">
+            <span class="text-primary fw-bold text-uppercase small">Demos</span>
+            <h2 class="fw-bold mb-3">Landing Pages</h2>
+            <p class="text-muted mb-5">A variety of landing page demos to get you started.</p>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-multipurpose.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 1 - Multipurpose</div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-app-mobile.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 2 - Mobile App</div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-app-desktop.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 3 - Desktop App</div></div></div>
+                
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-agency.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 4 - Agency</div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-lead-capture.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 5 - Lead Capture</div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-press.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 6 - Press</div></div></div>
+                
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-directory.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 7 - Directory</div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-rental.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 8 - Rental</div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-real-estate.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 9 - Real Estate</div></div></div>
+                
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-classifieds.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 10 - Classifieds</div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-resume.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 11 - Resume</div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="card shadow-sm border-0 card-hover text-center"><img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/landing-portfolio.jpg" class="card-img-top"><div class="card-body py-3 fw-bold">Demo 12 - Portfolio</div></div></div>
+            </div>
+        </div>
+    </section>
+<section class="py-5" style="background-color: #f2f6fc;">
+    <div class="container py-5 text-center">
+        <h2 class="fw-bold mb-3" style="color: #212832;">Inner Pages</h2>
+        <p class="text-muted mb-5 mx-auto" style="max-width: 700px;">A group of pre-build inner page demos are available to get your started when building out the rest of your project!</p>
+        
+        <div class="row g-4 text-start mb-4">
+            <div class="col-lg-4">
+                <h6 class="fw-bold mb-3 text-muted">Company Pages</h6>
+                <div class="card border-0 shadow-sm custom-list-card">
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Basic Page <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">About Page <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Pricing Page <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Contact Page <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Terms Page <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <h6 class="fw-bold mb-3 text-muted">Support Pages</h6>
+                <div class="card border-0 shadow-sm custom-list-card">
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Help Center <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Knowledgebase <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Message Center <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Support Ticket <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <h6 class="fw-bold mb-3 text-muted">Portfolio Pages</h6>
+                <div class="card border-0 shadow-sm custom-list-card">
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Grid <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Large Grid <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Masonry <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Case Study <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Project <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 text-start">
+            <div class="col-lg-4">
+                <h6 class="fw-bold mb-3 text-muted">Careers Pages</h6>
+                <div class="card border-0 shadow-sm custom-list-card">
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Careers List <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Position Details <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <h6 class="fw-bold mb-3 text-muted">Blog Pages</h6>
+                <div class="card border-0 shadow-sm custom-list-card">
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Overview <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Post <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                        <a href="#" class="list-group-item d-flex justify-content-between align-items-center">Archive <i class="fa-solid fa-arrow-right text-light-gray"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="py-5 bg-white">
+    <div class="container py-5 text-center">
+        <span class="badge bg-primary-soft text-primary rounded-pill px-3 py-2 mb-3">Customizable!</span>
+        <h2 class="fw-bold mb-3">Header Examples</h2>
+        <p class="text-muted mb-5">Build your own landing page by starting with one of these customizable header examples! You can customize the colors, content, borders, and more!</p>
+        
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm border-0 card-hover text-center">
+                    <img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/header-basic.jpg" class="card-img-top" alt="Basic">
+                    <div class="card-body py-3 fw-bold">Demo 1 - Basic</div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm border-0 card-hover text-center">
+                    <img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/header-basic-signup.jpg" class="card-img-top" alt="Basic Signup">
+                    <div class="card-body py-3 fw-bold">Demo 2 - Basic (Signup)</div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm border-0 card-hover text-center">
+                    <img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/header-graphic.jpg" class="card-img-top" alt="Graphic">
+                    <div class="card-body py-3 fw-bold">Demo 3 - Graphic</div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm border-0 card-hover text-center">
+                    <img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/header-graphic-signup.jpg" class="card-img-top" alt="Graphic Signup">
+                    <div class="card-body py-3 fw-bold">Demo 4 - Graphic (Signup)</div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm border-0 card-hover text-center">
+                    <img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/header-inner-page.jpg" class="card-img-top" alt="Inner Page">
+                    <div class="card-body py-3 fw-bold">Demo 5 - Inner Page</div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm border-0 card-hover text-center">
+                    <img src="https://sb-ui-kit-pro-vue.startbootstrap.com/assets/img/screenshots/header-nav-only.jpg" class="card-img-top" alt="Nav Only">
+                    <div class="card-body py-3 fw-bold">Demo 6 - Nav Only</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5" style="background-color: #f2f6fc;">
+    <div class="container py-5 text-center">
+        <h2 class="fw-bold mb-3" style="color: #212832;">Documentation</h2>
+        <p class="text-muted mb-5 mx-auto" style="max-width: 700px;">Comprehensive documentation includes usage instructions, component reference, and utility class usage instructions</p>
+        
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="display-1 fw-bold text-light-gray mb-3">70+</div>
+                <h5 class="fw-bold">Custom/Extended Components</h5>
+                <p class="text-muted px-lg-4">We've extended and restyled Bootstrap's default components, and built a suite of new custom components.</p>
+            </div>
+            <div class="col-md-4">
+                <div class="display-1 fw-bold text-light-gray mb-3">35+</div>
+                <h5 class="fw-bold">Pre-Built Page Examples</h5>
+                <p class="text-muted px-lg-4">Our pre-built page examples are a perfect way to get inspired for creating new pages and views.</p>
+            </div>
+            <div class="col-md-4">
+                <div class="display-1 fw-bold text-light-gray mb-3">100+</div>
+                <h5 class="fw-bold">Custom/Extended Utilities</h5>
+                <p class="text-muted px-lg-4">We've extended and created new utility classes to give you more control over your content with minimal custom CSS.</p>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <a href="#" class="btn btn-primary rounded-pill px-5 py-3 fw-bold shadow" style="background-color: #0061f2; border: none;">
+                VIEW DOCUMENTATION
+            </a>
+        </div>
+    </div>
+</section>
+   <footer class="py-5 bg-white">
+    <div class="container py-5">
+        <div class="row g-4">
+            <div class="col-lg-3">
+                <h5 class="fw-bold mb-3">SB UI Kit Pro</h5>
+                <p class="text-muted small">Build better websites</p>
+                <div class="d-flex gap-3 text-muted opacity-50">
+                    <i class="fab fa-instagram"></i> <i class="fab fa-facebook"></i> <i class="fab fa-github"></i> <i class="fab fa-twitter"></i>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="category-label mt-0">PRODUCT</h6>
+                <ul class="list-unstyled small text-muted lh-lg">
+                    <li>Landing</li><li>Pages</li><li>Sections</li><li>Documentation</li><li>Changelog</li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="category-label mt-0">TECHNICAL</h6>
+                <ul class="list-unstyled small text-muted lh-lg">
+                    <li>Documentation</li><li>Changelog</li><li>Theme Customizer</li><li>UI Kit</li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="category-label mt-0">INCLUDES</h6>
+                <ul class="list-unstyled small text-muted lh-lg">
+                    <li>Utilities</li><li>Components</li><li>Layouts</li><li>Code Samples</li><li>Products</li><li>Affiliates</li><li>Updates</li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-3">
+                <h6 class="category-label mt-0">LEGAL</h6>
+                <ul class="list-unstyled small text-muted lh-lg">
+                    <li>Privacy Policy</li><li>Terms and Conditions</li><li>License</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="my-5 opacity-10">
+        <div class="d-flex justify-content-between small text-muted">
+            <div>Copyright © Your Website 2020</div>
+            <div>Privacy Policy · Terms & Conditions</div>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

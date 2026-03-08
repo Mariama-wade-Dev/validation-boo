@@ -1,0 +1,222 @@
+/* =========================================
+   1. POLICE ET CONFIGURATION GÉNÉRALE
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&display=swap');
+
+:root {
+    --primary-blue: #0061f2;
+    --secondary-purple: #690061;
+    --teal-custom: #00ac69;
+    --text-dark: #212832;
+    --light-bg: #f2f6fc;
+}
+
+body {
+    font-family: 'Nunito Sans', sans-serif;
+    color: #4a5568;
+    overflow-x: hidden; /* Empêche le site de bouger de gauche à droite */
+    margin: 0;
+}
+
+/* =========================================
+   2. NAVBAR ET MEGA MENU (FIXES)
+   ========================================= */
+.navbar {
+    background-color: #212832 !important; /* Couleur sombre de la photo */
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    z-index: 1050;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.nav-link:hover {
+    color: #fff !important;
+}
+
+/* Mega Menu Setup */
+.dropdown-mega {
+    position: static;
+}
+
+.mega-menu {
+    width: 100%;
+    max-width: 850px;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    margin-top: 15px !important;
+}
+
+.dropdown-header {
+    font-size: 0.7rem;
+    letter-spacing: 0.05rem;
+    padding-left: 1rem;
+    text-transform: uppercase;
+}
+
+.dropdown-item {
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    color: #4a5568;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+    color: var(--primary-blue) !important;
+}
+
+/* Bouton Buy Now Teal */
+.btn-teal {
+    background-color: var(--teal-custom) !important;
+    border: none;
+    color: white !important;
+}
+
+.btn-teal:hover {
+    background-color: #009159 !important;
+    box-shadow: 0 4px 12px rgba(0, 172, 105, 0.4);
+}
+
+/* =========================================
+   3. HERO SECTION (HAUT DE PAGE)
+   ========================================= */
+.hero-section {
+    padding: 160px 0 120px;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-purple) 100%);
+    position: relative;
+    color: white;
+}
+
+/* =========================================
+   4. CARDS (LANDING PAGES & HEADERS)
+   ========================================= */
+.card-hover {
+    transition: all 0.3s ease;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.card-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 3rem rgba(33, 40, 50, 0.15) !important;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    object-position: top;
+}
+
+/* =========================================
+   5. INNER PAGES SECTION (GRISE/BLEUE)
+   ========================================= */
+.bg-light-blue {
+    background-color: var(--light-bg);
+}
+
+.inner-card {
+    border-radius: 0.5rem;
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.05);
+}
+
+.inner-list-item {
+    padding: 1rem 1.25rem;
+    font-size: 0.9rem;
+    color: #4a5568;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    background: white;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.inner-list-item:hover {
+    background-color: #f8f9fa;
+    color: var(--primary-blue);
+}
+
+.inner-list-item i {
+    color: #cbd5e0; /* Couleur des flèches */
+    font-size: 0.75rem;
+}
+
+.category-label {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: #718096;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+}
+
+/* =========================================
+   6. DOCUMENTATION (GROS CHIFFRES)
+   ========================================= */
+.stat-number {
+    color: #e0e5ec;
+    font-size: 6rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -3px;
+}
+
+.bg-primary-soft {
+    background-color: #cfe2ff !important;
+    color: var(--primary-blue) !important;
+}
+
+/* =========================================
+   7. BACK TO TOP (FIXE)
+   ========================================= */
+.btn-back-to-top {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffffff;
+    color: #4a5568;
+    width: 45px;
+    height: 45px;
+    border-radius: 8px;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    text-align: center;
+    line-height: 45px;
+    border: 1px solid #e0e5ec;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-back-to-top:hover {
+    bottom: 30px;
+    color: var(--primary-blue);
+}
+
+/* =========================================
+   8. FOOTER
+   ========================================= */
+footer .category-label {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+footer li {
+    margin-bottom: 0.5rem;
+}
+
+footer a {
+    text-decoration: none;
+    color: #718096;
+}
+
+footer a:hover {
+    color: var(--primary-blue);
+}
